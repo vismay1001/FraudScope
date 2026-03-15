@@ -1,0 +1,7 @@
+user_id,amount,location,device,time
+U101,500,Bangalore,Mobile,10
+U101,700,Bangalore,Mobile,11
+U101,90000,Dubai,Unknown,3
+U202,200,Delhi,Mobile,12
+U202,300,Delhi,Mobile,13
+U202,15000,Mumbai,Mobile,2
