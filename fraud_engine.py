@@ -5,6 +5,8 @@ from behavior import get_user_avg
 from rules import calculate_risk
 from ml_model import train_model, load_model, predict
 
+print("Rule-based detection active")
+
 df = pd.read_csv("transactions.csv")
 
 user_avg = get_user_avg(df)
