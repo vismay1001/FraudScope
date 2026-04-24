@@ -44,11 +44,13 @@ Geospatial visualization
 • Uses a map API (Leaflet with OpenStreetMap)  
 • Python generates transaction data in JSON format  
 • Frontend fetches and plots it using coordinates  
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/574d6a58-0fcd-48d1-9e6e-eb4f94a3cd75" /> 
 
 Color coding:  
 • Red means high risk  
 • Orange means medium risk  
 • Green means low risk  
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8b6d43d0-995d-475a-be0a-2393499c32de" />
 
 This makes it easy to understand transaction patterns visually.
 
